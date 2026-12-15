@@ -27,19 +27,19 @@
     },
     "homepage": "https://github.com/justusmbuvi/Twitch-Chatbot-in-Node.js#readme",
     "dependencies": {
-        "@twurple/api": "^6.1.1",
-        "@twurple/auth": "^6.1.0",
-        "@twurple/chat": "^6.1.1",
-        "axios": "^1.4.0",
-        "body-parser": "^1.20.2",
-        "cors": "^2.8.5",
-        "discord.js": "^14.9.0",
-        "dotenv": "^14.3.2",
-        "ejs": "^3.1.9",
-        "express": "^4.18.2",
-        "helmet": "^6.1.5",
-        "knex": "^2.4.2",
-        "pg": "^8.10.0",
-        "redis": "^4.6.5"
+        "@twurple/api": "6.2.0",
+        "@twurple/auth": "6.2.0",
+        "@twurple/chat": "6.2.0",
+        "axios": "1.22.0",
+        "body-parser": "1.20.9",
+        "cors": "2.8.5",
+        "discord.js": "14.28.1",
+        "dotenv": "14.3.2",
+        "ejs": "3.1.10",
+        "express": "4.22.3",
+        "helmet": "6.1.5",
+        "knex": "2.4.2",
+        "pg": "8.10.0",
+        "redis": "4.6.5"
     }
 }
