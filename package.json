@@ -6,6 +6,8 @@
     "type": "module",
     "scripts": {
         "start": "node app.js",
+        "dump:seed": "node scripts/dump-db-seed.js",
+        "restore:seed": "node scripts/restore-db-seed.js",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "repository": {
@@ -38,7 +40,6 @@
         "helmet": "6.1.5",
         "knex": "2.4.2",
         "pg": "8.10.0",
-        "redis": "4.6.5",
-        "tmi.js": "1.8.5"
+        "redis": "4.6.5"
     }
 }
